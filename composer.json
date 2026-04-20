@@ -1,0 +1,61 @@
+{
+  "name": "gsu-dle/gadget-log",
+  "description": "Gadget logging library",
+  "type": "library",
+  "keywords": [
+    "psr",
+    "psr-3",
+    "log"
+  ],
+  "homepage": "https://github.com/gsu-dle/gadget-log",
+  "license": "MIT",
+  "support": {
+    "issues": "https://github.com/gsu-dle/gadget-log/issues",
+    "wiki": "https://github.com/gsu-dle/gadget-log/wiki",
+    "source": "https://github.com/gsu-dle/gadget-log"
+  },
+  "require": {
+    "php": "^8.1",
+    "ext-json": "*",
+    "gsu-dle/gadget-core": "^1.0",
+    "gsu-dle/symfony-bundle": "^1.0",
+    "monolog/monolog": "^3.7",
+    "psr/log": "^3.0"
+  },
+  "require-dev": {
+    "phpstan/phpstan": "^2.0",
+    "phpstan/phpstan-strict-rules": "^2.0",
+    "phpstan/extension-installer": "^1.4",
+    "squizlabs/php_codesniffer": "^3.10"
+  },
+  "autoload": {
+    "psr-4": {
+      "Gadget\\Log\\": [
+        "src/",
+        "bundle/"
+      ]
+    }
+  },
+  "config": {
+    "allow-plugins": {
+      "phpstan/extension-installer": true
+    },
+    "sort-packages": true,
+    "optimize-autoloader": true,
+    "apcu-autoloader": true
+  },
+  "scripts": {
+    "phpcs": "vendor/bin/phpcs",
+    "phpstan": "vendor/bin/phpstan analyse -c phpstan.neon"
+  },
+  "repositories": [
+    {
+      "type": "vcs",
+      "url": "https://github.com/gsu-dle/gadget-core"
+    },
+    {
+      "type": "vcs",
+      "url": "https://github.com/gsu-dle/symfony-bundle"
+    }
+  ]
+}
