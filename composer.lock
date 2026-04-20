@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d99a312c240de7f3cdff7d52fcc4baa4",
+    "content-hash": "0bfeac5c911e29d2ae3c72f338177e6c",
     "packages": [
         {
             "name": "gsu-dle/gadget-core",
@@ -13,12 +13,6 @@
                 "type": "git",
                 "url": "https://github.com/gsu-dle/gadget-core.git",
                 "reference": "d9884bfc076ed582c9f3cdfddd0527e19b897289"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/gsu-dle/gadget-core/zipball/d9884bfc076ed582c9f3cdfddd0527e19b897289",
-                "reference": "d9884bfc076ed582c9f3cdfddd0527e19b897289",
-                "shasum": ""
             },
             "require": {
                 "ext-json": "*",
@@ -67,12 +61,6 @@
                 "type": "git",
                 "url": "https://github.com/gsu-dle/symfony-bundle.git",
                 "reference": "1d20ecbbbb3ef40d0e9e2504348c59a86df291c9"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/gsu-dle/symfony-bundle/zipball/1d20ecbbbb3ef40d0e9e2504348c59a86df291c9",
-                "reference": "1d20ecbbbb3ef40d0e9e2504348c59a86df291c9",
-                "shasum": ""
             },
             "require": {
                 "php": "^8.1",
@@ -1922,7 +1910,8 @@
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
-        "php": "^8.1"
+        "php": "^8.1",
+        "ext-json": "*"
     },
     "platform-dev": {},
     "plugin-api-version": "2.6.0"
